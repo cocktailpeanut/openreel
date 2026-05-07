@@ -1,0 +1,18 @@
+{
+  "title": "OpenReel Video",
+  "description": "Professional browser-based video editor. Open source CapCut alternative. 100% browser-based, no cloud uploads, no watermarks.",
+  "icon": "icon.png",
+  "links": [{
+    "title": "OpenReel Video",
+    "links": [{
+      "title": "Source",
+      "value": "https://github.com/Augani/openreel-video"
+    }, {
+      "title": "Live App",
+      "value": "https://openreel.video"
+    }, {
+      "title": "Pinokio Index",
+      "value": "https://beta.pinokio.co/apps/github-com-augani-openreel-video"
+    }]
+  }]
+}
